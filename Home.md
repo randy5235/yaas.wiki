@@ -9,7 +9,6 @@ REQUIREMENTS: <br />
 PHP 5.5 or higher (There is a compatibility pack available for PHP versions 5.3.7 and later, so you don't have to wait on version 5.5 for using this function. It comes in form of a single php file:
 https://github.com/ircmaxell/password_compat)
 
-PDO compatible database
-http://php.net/manual/en/pdo.drivers.php
+PDO compatible database (http://php.net/manual/en/pdo.drivers.php)
 
 

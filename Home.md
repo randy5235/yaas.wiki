@@ -10,4 +10,6 @@ PHP 5.5 or higher (There is a compatibility pack available for PHP versions 5.3.
 https://github.com/ircmaxell/password_compat)
 
 PDO compatible database
+http://php.net/manual/en/pdo.drivers.php
+
 

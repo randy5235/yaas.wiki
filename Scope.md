@@ -3,3 +3,4 @@ Iteration 1
 - User can create account
 - User can login
 - User can reset password
+- User role/rights mask 
